@@ -6,12 +6,16 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "poc": "node poc.mjs",
+    "poc2": "node poc2.mjs"
   },
   "dependencies": {
     "next": "16.0.6",
     "react": "19.2.0",
-    "react-dom": "19.2.0"
+    "react-dom": "19.2.0",
+    "form-data": "^4.0.1",
+    "node-fetch": "^2.7.0"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
